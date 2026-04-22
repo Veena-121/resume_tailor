@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;1,400&display=swap');
+
+:root {
+  --bg: #0e0f11;
+  --bg-2: #141618;
+  --bg-3: #1a1c1f;
+  --bg-4: #222428;
+  --border: rgba(255,255,255,0.07);
+  --border-2: rgba(255,255,255,0.12);
+  --text: #e8e6e1;
+  --text-2: #9a9690;
+  --text-3: #5c5a56;
+  --accent: #d4f075;
+  --accent-dim: rgba(212,240,117,0.12);
+  --accent-dim2: rgba(212,240,117,0.06);
+  --red: #ff6b6b;
+  --red-dim: rgba(255,107,107,0.12);
+  --amber: #ffb347;
+  --amber-dim: rgba(255,179,71,0.12);
+  --blue: #7eb8f7;
+  --blue-dim: rgba(126,184,247,0.12);
+  --radius: 10px;
+  --radius-lg: 16px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg-2); }
+::-webkit-scrollbar-thumb { background: var(--bg-4); border-radius: 2px; }
+
+::selection { background: var(--accent-dim); color: var(--accent); }
